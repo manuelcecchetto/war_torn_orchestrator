@@ -1,0 +1,47 @@
+# Dependencies
+node_modules/
+apps/*/node_modules/
+
+# Build output
+dist/
+dist-ssr/
+coverage/
+
+# Environment and local secrets
+.env
+.env.*
+!.env.example
+docs/faction-api-key.local.txt
+docs/user-api-key.local.txt
+
+# Runtime data
+apps/storage/
+data/
+docs/api-samples/
+docs/halloween-log-analysis.md*
+docs/war-attack-report*.md
+docs/war-postmortem.md
+tmp_*.json
+*.db
+*.sqlite
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Local/editor files
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.local
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
